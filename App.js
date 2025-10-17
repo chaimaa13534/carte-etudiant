@@ -63,6 +63,7 @@ const styles = StyleSheet.create({
     color: "#096262ff",
   },
   subtitle: {
+  
     fontSize: 18,
     fontWeight: "700",
     color: "#096262ff",
